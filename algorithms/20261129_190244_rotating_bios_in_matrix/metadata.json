@@ -1,0 +1,12 @@
+{
+  "topic": "Rotating bios in Matrix",
+  "language": "Rust",
+  "extension": ".rs",
+  "category": "rust",
+  "timestamp_utc": "2026-11-29T19:02:44.571531+00:00",
+  "source_file": "main.rs",
+  "files": [
+    "core.rs",
+    "main.rs"
+  ]
+}
