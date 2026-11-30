@@ -1,0 +1,12 @@
+{
+  "topic": "The state of Rust allocators in 2026: stabilised",
+  "language": "Rust",
+  "extension": ".rs",
+  "category": "rust",
+  "timestamp_utc": "2026-11-30T09:02:50.211078+00:00",
+  "source_file": "main.rs",
+  "files": [
+    "core.rs",
+    "main.rs"
+  ]
+}
