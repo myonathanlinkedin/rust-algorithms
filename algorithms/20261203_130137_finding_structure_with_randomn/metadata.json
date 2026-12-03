@@ -1,0 +1,13 @@
+{
+  "topic": "Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix",
+  "language": "Rust",
+  "extension": ".rs",
+  "category": "rust",
+  "timestamp_utc": "2026-12-03T13:01:37.561223+00:00",
+  "source_file": "main.rs",
+  "files": [
+    "types.rs",
+    "engine.rs",
+    "main.rs"
+  ]
+}
