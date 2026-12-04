@@ -1,0 +1,12 @@
+{
+  "topic": "Bridging Tiled Domain-Specific Languages to CPU Matrix Accelerator via MLIR Nano-Kernels",
+  "language": "Rust",
+  "extension": ".rs",
+  "category": "rust",
+  "timestamp_utc": "2026-12-04T09:01:55.671164+00:00",
+  "source_file": "main.rs",
+  "files": [
+    "core.rs",
+    "main.rs"
+  ]
+}
