@@ -1,0 +1,12 @@
+{
+  "topic": "HEALPix: A Framework for High\u2010Resolution Discretization and Fast Analysis of Data Distributed",
+  "language": "Rust",
+  "extension": ".rs",
+  "category": "rust",
+  "timestamp_utc": "2026-12-10T14:04:34.581712+00:00",
+  "source_file": "main.rs",
+  "files": [
+    "core.rs",
+    "main.rs"
+  ]
+}
