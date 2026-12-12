@@ -1,0 +1,12 @@
+{
+  "topic": "Optimization of sparse matrix-vector multiplication on emerging multicore platforms",
+  "language": "Rust",
+  "extension": ".rs",
+  "category": "rust",
+  "timestamp_utc": "2026-12-12T08:02:44.402567+00:00",
+  "source_file": "main.rs",
+  "files": [
+    "core.rs",
+    "main.rs"
+  ]
+}
