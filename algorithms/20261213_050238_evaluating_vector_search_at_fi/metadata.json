@@ -1,0 +1,12 @@
+{
+  "topic": "Evaluating Vector Search at Fixed Retrieval Quality",
+  "language": "Rust",
+  "extension": ".rs",
+  "category": "rust",
+  "timestamp_utc": "2026-12-13T05:02:38.975835+00:00",
+  "source_file": "main.rs",
+  "files": [
+    "core.rs",
+    "main.rs"
+  ]
+}
