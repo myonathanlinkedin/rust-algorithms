@@ -1,0 +1,12 @@
+{
+  "topic": "Resolution Lower Bounds versus the Weak Pigeonhole Principle",
+  "language": "Rust",
+  "extension": ".rs",
+  "category": "rust",
+  "timestamp_utc": "2026-12-16T23:03:38.249883+00:00",
+  "source_file": "main.rs",
+  "files": [
+    "core.rs",
+    "main.rs"
+  ]
+}
