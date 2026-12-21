@@ -1,0 +1,12 @@
+{
+  "topic": "CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels",
+  "language": "Rust",
+  "extension": ".rs",
+  "category": "rust",
+  "timestamp_utc": "2026-12-21T21:01:32.806119+00:00",
+  "source_file": "main.rs",
+  "files": [
+    "core.rs",
+    "main.rs"
+  ]
+}
