@@ -1,0 +1,12 @@
+{
+  "topic": "Multi-Stage Approximate Top-k Selection with Hardware-Aware Optimizer on Vector Processors",
+  "language": "Rust",
+  "extension": ".rs",
+  "category": "rust",
+  "timestamp_utc": "2026-12-23T08:02:42.470325+00:00",
+  "source_file": "main.rs",
+  "files": [
+    "core.rs",
+    "main.rs"
+  ]
+}
