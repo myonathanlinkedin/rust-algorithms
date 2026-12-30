@@ -1,0 +1,12 @@
+{
+  "topic": "Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents",
+  "language": "Rust",
+  "extension": ".rs",
+  "category": "rust",
+  "timestamp_utc": "2026-12-30T17:02:53.539444+00:00",
+  "source_file": "main.rs",
+  "files": [
+    "core.rs",
+    "main.rs"
+  ]
+}
