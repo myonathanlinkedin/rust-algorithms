@@ -1,0 +1,12 @@
+{
+  "topic": "Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Disaggregated MoE",
+  "language": "Rust",
+  "extension": ".rs",
+  "category": "rust",
+  "timestamp_utc": "2027-01-01T23:02:49.675219+00:00",
+  "source_file": "main.rs",
+  "files": [
+    "core.rs",
+    "main.rs"
+  ]
+}
